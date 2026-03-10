@@ -15,6 +15,7 @@ const UserSchema = new Schema<Iuser>(
     email: {
       type: String,
       require: true,
+      unique: true
     },
   },
   { timestamps: true },
